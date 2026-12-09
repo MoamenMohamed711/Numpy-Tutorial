@@ -55,8 +55,8 @@ Whether you are starting your journey in **Data Science**, **Machine Learning**,
 Clone the repository and install the required dependencies:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NumPy-Mastery.git
-cd NumPy-Mastery
+git clone https://github.com/MoamenMohamed711/Numpy-Tutorial.git
+cd Numpy-Tutorial
 pip install numpy jupyter
 ```
 
@@ -333,10 +333,6 @@ data_csv = np.genfromtxt('output.csv', delimiter=',')
 ---
 
 <div align="center">
-
-### 🤝 Contributing & License
-Feel free to fork this repository, open issues, or submit pull requests to add more examples!  
-Distributed under the **MIT License**.
 
 **Made with ❤️ for Python & Data Science Enthusiasts**
 
