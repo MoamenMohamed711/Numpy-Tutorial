@@ -651,15 +651,13 @@ Additional official references:
 | Random floats | `rng.uniform(low, high, size=n)` |
 | Random selection | `rng.choice(values, size=n)` |
 
-For a more compact command-by-command guide, see [`Quick_Reference/quick-reference.md`](quick-reference/quick-reference.md).
-
 ---
 
 ## Requirements
 
 - Python 3.9 or newer (the notebooks may also work with other compatible versions).
 - NumPy.
-- JupyterLab or Jupyter Notebook.
+- JupyterLab or Jupyter Notebook or use Google Colab
 
 
 <div align="center">
