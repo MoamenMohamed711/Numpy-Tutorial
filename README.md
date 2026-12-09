@@ -18,35 +18,28 @@
 
 1. [About this repository](#about-this-repository)
 2. [Learning path](#learning-path)
-3. [Repository structure](#repository-structure)
-4. [Installation and setup](#installation-and-setup)
-5. [NumPy at a glance](#numpy-at-a-glance)
-6. [Creating arrays](#1-creating-arrays)
-7. [Array dimensions and attributes](#2-array-dimensions-and-attributes)
-8. [Indexing and slicing](#3-indexing-and-slicing)
-9. [Data types and conversion](#4-data-types-and-conversion)
-10. [Array arithmetic and mathematical functions](#5-array-arithmetic-and-mathematical-functions)
-11. [Aggregation and statistics](#6-aggregation-and-statistics)
-12. [Shape manipulation](#7-shape-manipulation)
-13. [Filtering and Boolean indexing](#8-filtering-and-boolean-indexing)
-14. [Random number generation](#9-random-number-generation)
-15. [Broadcasting](#10-broadcasting)
-16. [Views, copies, and memory](#11-views-copies-and-memory)
-17. [Important concepts and common mistakes](#important-concepts-and-common-mistakes)
-18. [Practice exercises](#practice-exercises)
-19. [Learning resources](#learning-resources)
-20. [Quick reference](#quick-reference)
+3. [NumPy at a glance](#numpy-at-a-glance)
+4. [Creating arrays](#1-creating-arrays)
+5. [Array dimensions and attributes](#2-array-dimensions-and-attributes)
+6. [Indexing and slicing](#3-indexing-and-slicing)
+7. [Data types and conversion](#4-data-types-and-conversion)
+8. [Array arithmetic and mathematical functions](#5-array-arithmetic-and-mathematical-functions)
+9. [Aggregation and statistics](#6-aggregation-and-statistics)
+10. [Shape manipulation](#7-shape-manipulation)
+11. [Filtering and Boolean indexing](#8-filtering-and-boolean-indexing)
+12. [Random number generation](#9-random-number-generation)
+13. [Broadcasting](#10-broadcasting)
+14. [Views, copies, and memory](#11-views-copies-and-memory)
+15. [Important concepts and common mistakes](#important-concepts-and-common-mistakes)
+16. [Practice exercises](#practice-exercises)
+17. [Learning resources](#learning-resources)
+18. [Quick reference](#quick-reference)
 
 ---
 
 ## About this repository
+A comprehensive NumPy Learning Hub designed to provide a structured, beginner-friendly guide to NumPy, covering everything from fundamental concepts to advanced array operations. This repository combines practical learning materials, detailed explanations, Python code examples, and hands-on exercises from NumPy tutorials and learning sessions. It explores array creation, dimensions, indexing, slicing, data types, mathematical operations, statistical functions, reshaping, filtering, random number generation, broadcasting, and memory management (views vs. copies). The repository helps learners build a strong foundation in numerical computing with Python.
 
-This repository combines the material in the two supplied learning notebooks:
-
-- **NumPy Foundations — Session 1**: why NumPy is useful, memory layout, array creation, dimensions, attributes, indexing, slicing, and views versus copies. It also introduces the next topics in the learning path, including reshaping and stacking.
-- **NumPy Tutorial**: an extended, hands-on walkthrough covering array creation, data location and types, performance and memory comparisons, indexing, slicing, data types, arithmetic, mathematical and aggregate functions, reshaping, filtering, random numbers, broadcasting, views/copies, and six practice problems.
-
-The original notebooks are kept in `notebooks/`. This README is the single, ordered guide to the repository; the notebooks remain the detailed, executable source material, including their examples and exercises.
 
 ## Learning path
 
@@ -69,81 +62,7 @@ Follow this order to build your understanding step by step:
 | 13 | Views and copies | Understand shared memory and prevent accidental modification | Both |
 | 14 | Practice | Solve the included creation, slicing, dtype, arithmetic and reshape tasks | Both |
 
-## Repository structure
-
-```text
-numpy-learning-hub/
-│
-├── README.md                         # Complete guide (this file)
-├── README_AR.md                      # Short Arabic getting-started guide
-├── requirements.txt                  # Python dependencies
-├── .gitignore
-│
-├── assets/
-│   └── numpy-banner.gif              # Animated GitHub banner
-│
-├── notebooks/
-│   ├── 01_numpy_foundations_session_1.ipynb
-│   └── 02_numpy_tutorial_and_practice.ipynb
-│
-└── docs/
-    └── quick-reference.md            # Compact syntax reference
-```
-
-## Installation and setup
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<your-username>/numpy-learning-hub.git
-cd numpy-learning-hub
-```
-
-Replace `<your-username>` with your GitHub username.
-
-### 2. Create a virtual environment (recommended)
-
-```bash
-python -m venv .venv
-```
-
-Activate it:
-
-```bash
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
-
-# Windows Command Prompt
-.venv\Scripts\activate.bat
-
-# macOS / Linux
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-If you prefer to install the core packages manually:
-
-```bash
-pip install numpy jupyterlab
-```
-
-### 4. Run the notebooks
-
-```bash
-jupyter lab
-```
-
-Open the `notebooks/` directory in JupyterLab and follow this sequence:
-
-1. `01_numpy_foundations_session_1.ipynb`
-2. `02_numpy_tutorial_and_practice.ipynb`
-
-You can also open and run the notebooks in VS Code with its Jupyter extension, or upload them to Google Colab.
+---
 
 ---
 
