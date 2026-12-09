@@ -20,7 +20,7 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Welcome to the **NumPy Mastery Repository**! This repository is a complete, structured reference covering everything from the official **NumPy Tutorial** fundamentals to advanced practical concepts, memory optimization tricks, and real-world data manipulation techniques covered in intensive **NumPy Sessions**.
 
@@ -28,30 +28,9 @@ Whether you are starting your journey in **Data Science**, **Machine Learning**,
 
 ---
 
-## 🗂️ Repository Structure
-
-```text
-📦 NumPy-Mastery
- ┣ 📂 01_Core_Tutorial/
- ┃ ┣ 📜 01_arrays_and_creation.ipynb
- ┃ ┣ 📜 02_indexing_and_slicing.ipynb
- ┃ ┣ 📜 03_shape_manipulation.ipynb
- ┃ ┗ 📜 04_ufuncs_and_math.ipynb
- ┣ 📂 02_Session_Extras_and_Deep_Dive/
- ┃ ┣ 📜 05_memory_layout_views_vs_copies.ipynb
- ┃ ┣ 📜 06_advanced_broadcasting_tricks.ipynb
- ┃ ┣ 📜 07_boolean_masking_and_fancy_indexing.ipynb
- ┃ ┣ 📜 08_linear_algebra_and_statistics.ipynb
- ┃ ┗ 📜 09_vectorization_vs_loops_benchmark.ipynb
- ┣ 📂 datasets/
- ┃ ┗ 📜 sample_data.csv
- ┣ 📜 requirements.txt
- ┗ 📜 README.md
-```
-
 ---
 
-## 📚 Table of Contents
+##  Table of Contents
 
 1. [Installation & Setup](#-installation--setup)
 2. [Part I: NumPy Core Tutorial](#-part-i-numpy-core-tutorial)
@@ -71,7 +50,7 @@ Whether you are starting your journey in **Data Science**, **Machine Learning**,
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 Clone the repository and install the required dependencies:
 
@@ -88,7 +67,7 @@ import numpy as np
 
 ---
 
-## 📘 Part I: NumPy Core Tutorial
+##  Part I: NumPy Core Tutorial
 
 ### 1. Array Creation & Attributes
 The core of NumPy is the homogeneous multidimensional array (`ndarray`).
@@ -340,7 +319,7 @@ data_csv = np.genfromtxt('output.csv', delimiter=',')
 
 ---
 
-## ⚡ Quick Cheat Sheet
+##  Quick Cheat Sheet
 
 | Task | Function / Syntax |
 | :--- | :--- |
