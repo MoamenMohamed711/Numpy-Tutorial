@@ -661,21 +661,6 @@ For a more compact command-by-command guide, see [`docs/quick-reference.md`](doc
 - NumPy.
 - JupyterLab or Jupyter Notebook.
 
-Install the packages listed in [`requirements.txt`](requirements.txt).
-
-## Notes about the notebooks
-
-- The two supplied notebooks are retained as the detailed, executable learning material.
-- The Session 1 notebook explicitly marks a point where the session stopped and lists aggregation, broadcasting and Boolean masking as upcoming Session 2 subjects. Those topics are covered in the separate NumPy Tutorial notebook in this repository.
-- Some cells are prompts, incomplete exercises, or demonstrations intended to illustrate behavior and errors. Read the cell text and comments before running them.
-- Small timing and memory comparisons are demonstrations, not universal performance guarantees; results depend on environment and workload.
-- This README organizes and explains the topics. It does not replace the examples and cell-by-cell content in the notebooks.
-
-## Contributing
-
-Found a typo, unclear explanation or useful exercise? Open an issue or submit a pull request with a concise description of the change.
-
----
 
 <div align="center">
 
