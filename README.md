@@ -172,7 +172,7 @@ np.cumsum(data, axis=1)  # Cumulative sum across rows
 
 ---
 
-## 🚀 Part II: Session Extras & Advanced Concepts
+##  Part II: Session Extras & Advanced Concepts
 
 ### 6. Memory Management: Views vs. Copies
 Understanding how NumPy shares memory avoids subtle bugs in data pipelines:
