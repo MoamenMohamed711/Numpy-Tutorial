@@ -651,7 +651,7 @@ Additional official references:
 | Random floats | `rng.uniform(low, high, size=n)` |
 | Random selection | `rng.choice(values, size=n)` |
 
-For a more compact command-by-command guide, see [`Quick-Reference/quick-reference.md`](quick-reference/quick-reference.md).
+For a more compact command-by-command guide, see [`Quick_Reference/quick-reference.md`](quick-reference/quick-reference.md).
 
 ---
 
